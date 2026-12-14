@@ -2,7 +2,7 @@
 
 # Hey, I'm Aakash Murthy 👋
 
-[![GitHub followers](https://img.shields.io/github/followers/aakashmurthy?label=Follow&style=social)](https://github.com/aakashmurthy) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-aakashmurthy-blue?logo=linkedin)](https://linkedin.com/in/aakashmurthy)
+[![GitHub followers](https://img.shields.io/github/followers/aakashmurthy?label=Follow&style=social)](https://github.com/aakashmurthy) [![LinkedIn](https://img.shields.io/badge/LinkedIn-aakashmurthy-blue?logo=linkedin)](https://linkedin.com/in/aakashmurthy)
 
 </div>
 
