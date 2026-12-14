@@ -1,50 +1,26 @@
 <div align="center">
 
-# Hi, I'm Aakash Murthy
+# Hey, I'm Aakash Murthy 👋
 
-### Applied CS graduate focused on AI features, full-stack applications, APIs, and developer tooling.
-
-[![GitHub followers](https://img.shields.io/github/followers/aakashmurthy?label=Follow&style=social)](https://github.com/aakashmurthy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aakashmurthy-blue?logo=linkedin)](https://linkedin.com/in/aakashmurthy)
+[![GitHub followers](https://img.shields.io/github/followers/aakashmurthy?label=Follow&style=social)](https://github.com/aakashmurthy) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-aakashmurthy-blue?logo=linkedin)](https://linkedin.com/in/aakashmurthy)
 
 </div>
 
----
+I'm an AI & Data Analyst at PACCAR Powertrain. I use SQL in Snowflake to dig into warranty claims and build Tableau dashboards so engineers can spot recurring problems. My reporting tools and LLM workflows for classifying claims save the team about three engineer-days a month.
 
-## About me
+I've also run an e-commerce business since 2020. I write Python scripts to find products, compare prices with other sellers, and estimate what I'll earn on each sale.
 
-I'm a recent Applied Computer Science graduate from Oregon State University, with a concentration in Artificial Intelligence. I like building practical software that connects AI, APIs, data, and user-facing applications.
+I studied Applied Computer Science at Oregon State University with a focus on AI. I live in Bellingham, Washington, and love to ski.
 
-My work spans LLM integrations, full-stack web apps, REST APIs, automated testing, Dockerized backends, and developer tooling. I also run an independent e-commerce operation where I use Python scripts for sourcing, competitor analysis, profitability forecasting, and operational automation.
+## Pinned projects
 
-Currently interested in:
+- **[Orderoo](https://github.com/aakashmurthy/orderoo)** is a TypeScript desktop app that reads Walmart and Target confirmation emails over IMAP and keeps your purchase history on your computer.
+- **[Job Scraper](https://github.com/aakashmurthy/Linkedin-Discord-Job-Scraper-Bot)** is my fork of a Python job alert bot. It picks search terms from your résumé, checks listings for a match, and sends alerts to Discord or other services through Apprise.
+- **[Geography Guesser](https://github.com/aakashmurthy/react-geography-guesser)** is a React and TypeScript game where you guess your location from Google Street View. I designed the service that picks a random spot within the region you choose.
+- **[smallsh](https://github.com/aakashmurthy/smallsh)** is a shell I wrote in C for my operating systems class. It supports `cd`, runs commands using `fork()`, and handles input and output redirection.
 
-- AI-assisted workflows and LLM-powered product features
-- Backend API design and full-stack application development
-- Automation, data pipelines, and practical developer tools
+## Other work
 
----
+**GrowthForge** · I helped ship an AI agent for a Portland startup. I integrated Claude to summarize and analyze news articles and built an API that stores articles in a vector database for trend analysis.
 
-## Tech stack
-
-**Languages**  
-JavaScript/TypeScript, Python, C, C++, Java, SQL
-
-**Web and Backend**  
-React, Vue, Node.js, Express.js, REST APIs
-
-**Databases**  
-MongoDB, MongoDB Atlas, MySQL, vector databases
-
-**Tools and Platforms**  
-Git, Docker, Linux, GitHub Actions, VS Code, Jest, Cypress, gdb, Valgrind
-
-**AI and APIs**  
-Anthropic Claude, LLM tool-calling, prompt engineering, Google Maps API, Google Street View API
-
----
-
-## Connect
-
-- GitHub: [github.com/aakashmurthy](https://github.com/aakashmurthy)
-- LinkedIn: [linkedin.com/in/aakashmurthy](https://linkedin.com/in/aakashmurthy)
+**Tarpaulin** · My team built a REST API for managing courses with Express and MySQL. I containerized the API and database with Docker and documented the endpoints with OpenAPI.
